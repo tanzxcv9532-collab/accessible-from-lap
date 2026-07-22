@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>แบบฟอร์มลงทะเบียน</title>
+</head>
+<body>
+
+  <header>
+    <h1>แบบฟอร์มลงทะเบียน</h1>
+  </header>
+
+  <nav>
+    <a href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
+  </nav>
+
+  <main id="main-content">
+    <form>
+      <div>
+        <label for="fullname">ชื่อ-นามสกุล</label>
+        <input type="text" id="fullname" name="fullname" required>
+      </div>
+
+      <div>
+        <label for="email">อีเมล</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div>
+        <label for="phone">เบอร์โทรศัพท์</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required aria-describedby="phone-hint">
+        <small id="phone-hint">กรอกตัวเลข 10 หลัก ไม่ต้องมีขีด</small>
+      </div>
+
+      <div>
+        <label for="age">อายุ</label>
+        <input type="number" id="age" name="age" min="1" max="120">
+      </div>
+
+      <div>
+        <label for="birthdate">วันเกิด</label>
+        <input type="date" id="birthdate" name="birthdate">
+      </div>
+
+      <div>
+        <label for="message">ข้อความ</label>
+        <textarea id="message" name="message"></textarea>
+      </div>
+
+      <fieldset>
+        <legend>เพศ</legend>
+
+        <div>
+          <input type="radio" id="gender-male" name="gender" value="male">
+          <label for="gender-male">ชาย</label>
+        </div>
+
+        <div>
+          <input type="radio" id="gender-female" name="gender" value="female">
+          <label for="gender-female">หญิง</label>
+        </div>
+
+        <div>
+          <input type="radio" id="gender-other" name="gender" value="other">
+          <label for="gender-other">ไม่ระบุ</label>
+        </div>
+      </fieldset>
+
+      <button type="submit">ส่งฟอร์ม</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 แบบฟอร์มตัวอย่างสำหรับ Lab</p>
+  </footer>
+
+</body>
+</html>
